@@ -1,0 +1,14 @@
+# mobile
+zigzag-mobile-skeleton/node_modules/
+zigzag-mobile-skeleton/.expo/
+zigzag-mobile-skeleton/.env
+
+# rust
+zigzag-services/target/
+zigzag-services/**/target/
+zigzag-services/.env
+zigzag-services/**/.env
+zigzag-services/**/__pycache__/
+
+# misc
+.DS_Store
